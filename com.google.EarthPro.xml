@@ -2,11 +2,11 @@
 <component type="desktop">
   <id>com.google.EarthPro</id>
   <metadata_license>CC0-1.0</metadata_license>
-  <project_license>LicenseRef-proprietary</project_license>
+  <project_license>LicenseRef-proprietary=https://www.google.com/help/terms_maps-earth/</project_license>
   <name>Google Earth Pro</name>
   <summary>3D planet viewer</summary>
   <description>
-    <p>Create maps with advanced tools: Google Earth Pro on desktop is free for users with advanced feature needs. 
+    <p>Create maps with advanced tools: Google Earth Pro on desktop is free for users with advanced feature needs.
       Import and export GIS data, and go back in time with historical imagery</p>
   </description>
 
